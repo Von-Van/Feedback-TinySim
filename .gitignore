@@ -1,0 +1,25 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+.env
+.env.*
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+
+# Caches
+openai_api_cache.pickle
+**/openai_api_cache.pickle
+
+# Generated artifacts
+project2/P2 Deliverable 3/logs/
+project2/P2 Deliverable 3/backups/
+project2/P2 Deliverable 3/outputs/*
+!project2/P2 Deliverable 3/outputs/visualizations/
+!project2/P2 Deliverable 3/outputs/visualizations/*
